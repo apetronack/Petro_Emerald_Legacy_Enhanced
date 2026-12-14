@@ -210,3 +210,9 @@ const u16 gMetatileAttributes_UnionRoom[] = INCBIN_U16("data/tilesets/secondary/
 
 const u16 gMetatiles_ShadyForest[] = INCBIN_U16("data/tilesets/secondary/shady_forest/metatiles.bin");
 const u16 gMetatileAttributes_ShadyForest[] = INCBIN_U16("data/tilesets/secondary/shady_forest/metatile_attributes.bin");
+
+const u16 gMetatiles_CavesAltPrimary[] = INCBIN_U16("data/tilesets/primary/caves_alt_primary/metatiles.bin");
+const u16 gMetatileAttributes_CavesAltPrimary[] = INCBIN_U16("data/tilesets/primary/caves_alt_primary/metatile_attributes.bin");
+
+const u16 gMetatiles_CavesAltSecondary[] = INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/metatiles.bin");
+const u16 gMetatileAttributes_CavesAltSecondary[] = INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/metatile_attributes.bin");

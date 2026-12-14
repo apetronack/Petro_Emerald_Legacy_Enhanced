@@ -847,3 +847,25 @@ const struct Tileset gTileset_ShadyForest =
     .metatileAttributes = gMetatileAttributes_ShadyForest,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_CavesAltPrimary =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_CavesAltPrimary,
+    .palettes = gTilesetPalettes_CavesAltPrimary,
+    .metatiles = gMetatiles_CavesAltPrimary,
+    .metatileAttributes = gMetatileAttributes_CavesAltPrimary,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CavesAltSecondary =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_CavesAltSecondary,
+    .palettes = gTilesetPalettes_CavesAltSecondary,
+    .metatiles = gMetatiles_CavesAltSecondary,
+    .metatileAttributes = gMetatileAttributes_CavesAltSecondary,
+    .callback = NULL,
+};

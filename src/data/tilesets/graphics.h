@@ -1672,3 +1672,41 @@ const u16 gTilesetPalettes_ShadyForest[][16] =
 };
 
 const u32 gTilesetTiles_ShadyForest[] = INCBIN_U32("data/tilesets/secondary/shady_forest/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_CavesAltPrimary[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/caves_alt_primary/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_CavesAltPrimary[] = INCBIN_U32("data/tilesets/primary/caves_alt_primary/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_CavesAltSecondary[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/caves_alt_secondary/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_CavesAltSecondary[] = INCBIN_U32("data/tilesets/secondary/caves_alt_secondary/tiles.4bpp.lz");
