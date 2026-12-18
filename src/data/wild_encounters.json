@@ -19286,6 +19286,40 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_LAVA_TUBE_UNDERWATER_ENTRANCE",
+          "base_label": "gLavaTube_UnderwaterEntrance0",
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 25,
+                "max_level": 35,
+                "species": "SPECIES_CLAMPERL"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_CHINCHOU"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_SEAKING"
+              },
+              {
+                "min_level": 33,
+                "max_level": 35,
+                "species": "SPECIES_RELICANTH"
+              },
+              {
+                "min_level": 34,
+                "max_level": 38,
+                "species": "SPECIES_LANTURN"
+              }
+            ]
+          }
         }
       ]
     },

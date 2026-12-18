@@ -24,7 +24,7 @@ ScorchedSlab_EventScript_TryShowEntei::
 
 ScorchedSlab_OnResume:
 	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, ScorchedSlab_EventScript_TryRemoveEntei
-	setdivewarp MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS, 0, 10
+	setdivewarp MAP_LAVA_TUBE_UNDERWATER_ENTRANCE, 3, 13
 	end
 
 ScorchedSlab_EventScript_TryRemoveEntei::

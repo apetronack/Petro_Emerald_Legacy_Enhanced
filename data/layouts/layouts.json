@@ -4580,6 +4580,16 @@
       "secondary_tileset": "gTileset_ShadyForest",
       "border_filepath": "data/layouts/JohtoSanctuary_StantlerClearing/border.bin",
       "blockdata_filepath": "data/layouts/JohtoSanctuary_StantlerClearing/map.bin"
+    },
+    {
+      "id": "LAYOUT_LAVA_TUBE_UNDERWATER_ENTRANCE",
+      "name": "LavaTube_UnderwaterEntrance_Layout",
+      "width": 7,
+      "height": 15,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Underwater",
+      "border_filepath": "data/layouts/LavaTube_UnderwaterEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/LavaTube_UnderwaterEntrance/map.bin"
     }
   ]
 }

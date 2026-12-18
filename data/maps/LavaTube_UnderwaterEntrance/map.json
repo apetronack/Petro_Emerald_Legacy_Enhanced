@@ -1,0 +1,28 @@
+{
+  "id": "MAP_LAVA_TUBE_UNDERWATER_ENTRANCE",
+  "name": "LavaTube_UnderwaterEntrance",
+  "layout": "LAYOUT_LAVA_TUBE_UNDERWATER_ENTRANCE",
+  "music": "MUS_UNDERWATER",
+  "region_map_section": "MAPSEC_SCORCHED_SLAB",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERWATER",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": 0,
+  "object_events": [
+
+  ],
+  "warp_events": [
+
+  ],
+  "coord_events": [
+
+  ],
+  "bg_events": [
+
+  ]
+}

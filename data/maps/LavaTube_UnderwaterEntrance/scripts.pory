@@ -1,0 +1,20 @@
+mapscripts LavaTube_UnderwaterEntrance_MapScripts {
+    MAP_SCRIPT_ON_DIVE_WARP: LavaTube_UnderwaterEntrance_OnDiveWarp
+}
+
+script LavaTube_UnderwaterEntrance_OnDiveWarp {
+    // Two dive exits: One to the north (to new lava tube), 
+    // other to the south (to scorched slab)
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+
+    // South dive exit from Y12+ (to scorched slab)
+    if (var(VAR_0x8005) >= 12) {
+        setdivewarp(MAP_SCORCHED_SLAB, 7, 13)
+        end
+    }
+
+    // North dive exit otherwise (to new lava tube)
+    // TODO: Implement north dive exit to new lava tube
+    //setdivewarp(MAP_NEW_LAVA_TUBE, X, Y)
+    end
+}
