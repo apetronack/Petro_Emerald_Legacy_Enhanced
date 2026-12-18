@@ -8,6 +8,7 @@ void CreateShinyLaironEnemy(void);
 void CreateShinyPikachuEnemy(void);
 void GiveGiftRelicanth(void);
 void CreateShinyStantlerEnemy(void);
+void CreateShinyHoundourEnemy(void);
 void ScriptSetMonMoveSlot(u8, u16, u8);
 void ReducePlayerPartyToSelectedMons(void);
 void HealPlayerParty(void);

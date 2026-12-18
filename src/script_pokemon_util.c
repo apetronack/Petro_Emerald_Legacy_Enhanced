@@ -218,6 +218,20 @@ void CreateShinyStantlerEnemy(void)
     SetMonMoveSlot(&gEnemyParty[0], MOVE_EARTHQUAKE, 3);
 }
 
+void CreateShinyHoundourEnemy(void)
+{
+    u8 abilityNum = 1; // ABILITY_FLASH_FIRE (slot 1)
+
+    ZeroEnemyPartyMons();
+    FlagSet(FLAG_SHINY_CREATION);
+    CreateMonWithNature(&gEnemyParty[0], SPECIES_HOUNDOUR, 24, MAX_PER_STAT_IVS, NATURE_HASTY);
+    SetMonData(&gEnemyParty[0], MON_DATA_ABILITY_NUM, &abilityNum);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_FLAMETHROWER, 0);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_TORMENT, 1);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_BEAT_UP, 2);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_WILL_O_WISP, 3);
+}
+
 // Gift Relicanth for completing the Roxanne quest.
 // Above-average IVs (25 each), random nature, holds Hard Stone, default moves.
 // gSpecialVar_Result: MON_GIVEN_TO_PARTY=0, MON_GIVEN_TO_PC=1, MON_CANT_GIVE=2

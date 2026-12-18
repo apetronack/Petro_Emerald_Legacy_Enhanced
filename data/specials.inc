@@ -552,3 +552,4 @@ gSpecials::
 	def_special GiveGiftRelicanth
 	def_special CreateShinyPikachuEnemy
 	def_special CreateShinyStantlerEnemy
+	def_special CreateShinyHoundourEnemy
